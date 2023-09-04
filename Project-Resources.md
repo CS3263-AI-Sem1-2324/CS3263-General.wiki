@@ -22,3 +22,43 @@
     1. <https://www.gocoder.one/blog/ai-game-competitions-list>
     2. <https://www.aicrowd.com/>
     3. <https://2023.ieee-cog.org/competitions/>
+
+## Datasets
+
+These are some of the datasets which you can use to get started with your problem statement. However, feel free to find other resources or create your own datasets.
+
+* [Kaggle](https://www.kaggle.com/datasets?search=social+good) - these datasets are specifically for the tag “social good”.
+* [Natural language processing datasets](https://nlpprogress.com/): links to many NLP problems and their datasets.
+* [OpenAI Gym](https://www.gymlibrary.dev/): toolkit for developing and comparing reinforcement learning algorithms.
+* [LTA Datamall](https://datamall.lta.gov.sg/content/datamall/en.html): contains static and dynamic datasets for Singapore’s vehicular traffic.
+* [OpenStreetMaps](https://www.openstreetmap.org/): contains network information for geospatial data.
+* [Reddit](https://www.reddit.com/r/datasets/): Reddit datasets 
+* [Google Public Datasets](https://www.google.com/publicdata/directory)  
+* [European Union Open Data Portal](https://data.europa.eu/euodp/en/data/) 
+* [US Healthcare Data](https://healthdata.gov/)
+
+## Libraries
+
+* [PyTorch](https://pytorch.org/): open-source deep learning framework.
+* [HuggingFace](https://huggingface.co/docs/transformers/index): Package containing pretrained transformer-based models for different AI tasks.
+* Explainable AI [IBM](https://github.com/Trusted-AI/AIX360), [MSFT](https://learn.microsoft.com/en-us/azure/machine-learning/how-to-machine-learning-interpretability-aml): Package for implementing various explainable ai methods.
+* [NetworkX](https://networkx.org/): python package for manipulating graphs.
+* [OSMnx](https://osmnx.readthedocs.io/en/stable/): Python package that lets you download geospatial data from OpenStreetMap and model, project, visualize, and analyse real-world street networks
+* [Natural language Toolkit (NLTK)](http://nltk.org/): a set of tools for basic NLP (Natural Language Processing) in Python
+* [OpenCV](https://opencv.org/): Python libraries for simple computer vision
+* [BeautifulSoup](https://www.crummy.com/software/BeautifulSoup/bs4/doc/), [Scrapy](https://scrapy.org/), [Scrapera](https://github.com/DarshanDeshpande/Scrapera): Python web scrappers to create your own datasets.
+* [Pandas](https://pandas.pydata.org/), [NumPy](https://numpy.org/), [GeoPandas](https://geopandas.org/en/stable/) (Pandas for geospatial data): data science packages.
+* [CausalInference](https://causalinferenceinpython.org/): package that implements various statistical methods for inference.
+
+## Miscellaneous
+
+* [Probabilistic Graphical Models](http://www.cs.cmu.edu/~epxing/Class/10708-14/lecture.html): PGM lectures conducted in CMU by Prof Eric Xing.
+* [PythonRobotics](https://github.com/AtsushiSakai/PythonRobotics): A useful python libraries for robotics.
+* [Explainable AI (XAI) papers:](https://arxiv.org/search/cs?query=explainable+ai&searchtype=all&abstracts=show&order=-announced_date_first&size=50) arXiv links for papers on explainable AI
+* [Collection of all explainable AI resources](https://github.com/wangyongjie-ntu/Awesome-explainable-AI)
+* [Blog](https://library.famu.edu/c.php?g=577356&p=3982811) on how to conduct literature review.
+* For SoC accounts and clusters:
+    - How to register for SoC account: <https://mysoc.nus.edu.sg/~newacct>
+    - How to apply/activate SoC computing clusters: <https://mysoc.nus.edu.sg/~myacct/services.cgi>
+    - SoC computing clusters using guide: <https://dochub.comp.nus.edu.sg/cf/guides/compute-cluster/start>
+    - How to setup SoC VPN: <https://dochub.comp.nus.edu.sg/cf/guides/network/vpn>
