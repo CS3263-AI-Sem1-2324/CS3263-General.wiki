@@ -1,7 +1,7 @@
 ## For project types 1-2 (exposition and application), some good sources of references include:
 
 * Your "AI: A Morden Approach" textbook.
-* Association for the Advancement of Artificial Intelligence (AAAI) website: <www.aaai.org>
+* Association for the Advancement of Artificial Intelligence (AAAI) website: <https://aaai.org/>
 * International Conference on Automated Planning and Scheduling website: <http://www.icaps-conference.org>
 * Online lectures on AI in Video games, Drug Discovery, AI for good
 * Online proceedings of the premier AI conferences and workshops
