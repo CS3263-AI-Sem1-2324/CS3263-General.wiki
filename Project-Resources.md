@@ -15,7 +15,7 @@
 ## For project type 3 (competition), some relevant competitions include:
 
 * ICAPS Planning competition <http://ipc.icaps-conference.org/> 
-* Lux AI challenge <https://www.kaggle.com/c/lux-ai-2021>
+* Lux AI challenge <https://www.lux-ai.org/>
 * `>_Terminal` game challenge <https://terminal.c1games.com/> 
 * AWS Deepracer competition <https://aws.amazon.com/deepracer/>
 * More links: 
