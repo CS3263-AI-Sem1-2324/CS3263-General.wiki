@@ -8,7 +8,7 @@
 * Rule-Based Expert System Shell: <https://www.clipsrules.net>
 * On Reinforcement Learning:
     1. A list of key papers in reinforcement learning: <https://spinningup.openai.com/en/latest/spinningup/keypapers.html>
-    2. OpenAI Gym environments: <https://www.gymlibrary.dev/> 
+    2. OpenAI Gym environments: <https://gymnasium.farama.org/> 
     3. pysc2: an interface of StarCraft II mini-games environment: <https://github.com/deepmind/pysc2>
     4. MineRL: an interface and replay database of MineCraft game environment: <https://minerl.io/basalt/>
 
