@@ -21,4 +21,4 @@
 * More links: 
     1. <https://www.gocoder.one/blog/ai-game-competitions-list>
     2. <https://www.aicrowd.com/>
-    3. <https://ieee-cog.org/2021/index.html#competitions_section>
+    3. <https://2023.ieee-cog.org/competitions/>
